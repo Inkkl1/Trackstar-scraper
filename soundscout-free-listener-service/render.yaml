@@ -3,6 +3,6 @@ services:
     name: soundscout-listener-scraper
     runtime: docker
     dockerfilePath: ./listener-api/Dockerfile
-    dockerContext: .
+    dockerContext: ./listener-api
     plan: free
     healthCheckPath: /health
