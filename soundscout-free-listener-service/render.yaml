@@ -3,7 +3,7 @@ services:
     name: soundscout-listener-scraper
     runtime: docker
     rootDir: listener-api
-    dockerfilePath: ./Dockerfile
+    ddockerfilePath: listener-api/Dockerfile
     plan: free
     healthCheckPath: /health
     envVars:
