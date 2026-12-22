@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: soundscout-listener-scraper
+    runtime: docker
+    rootDir: listener-api
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: SCRAPER_API_KEY
+        generateValue: true
+      - key: CACHE_TTL_SECONDS
+        value: "21600"
+      - key: API_REQUESTS_PER_MINUTE
+        value: "30"
