@@ -2,8 +2,9 @@ services:
   - type: web
     name: soundscout-listener-scraper
     runtime: docker
-    dockerfilePath: ./listener-api/Dockerfile
-    dockerContext: ./listener-api
+    rootDir: listener-api
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
     plan: free
     healthCheckPath: /health
     envVars:
